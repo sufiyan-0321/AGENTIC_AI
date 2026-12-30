@@ -1,0 +1,66 @@
+[
+  {
+    "question": "What is the cheapest listing in Surat under Rs 60,000?",
+    "tool_calls": [
+      {
+        "tool": "search_listings",
+        "args": {
+          "city": "Surat",
+          "max_price": 60000
+        },
+        "count": 37
+      }
+    ],
+    "answer": "The cheapest listing in Surat under Rs 60,000 is BK0299: Garuda (2013, 77532 km) for Rs 24,517."
+  },
+  {
+    "question": "What is the average price of Garuda bikes?",
+    "tool_calls": [
+      {
+        "tool": "average_price",
+        "args": {
+          "brand": "Garuda"
+        },
+        "output": {
+          "found": true,
+          "brand": "Garuda",
+          "listing_count": 56,
+          "average_price_inr": 65321.5
+        }
+      }
+    ],
+    "answer": "The average price for Garuda across 56 listings is Rs 65,321.50."
+  },
+  {
+    "question": "Show listings in Ahmedabad under Rs 50,000.",
+    "tool_calls": [
+      {
+        "tool": "search_listings",
+        "args": {
+          "city": "Ahmedabad",
+          "max_price": 50000
+        },
+        "count": 18
+      }
+    ],
+    "answer": "Found 18 listings in Ahmedabad under Rs 50,000. Top 2 cheapest: BK0141 Kinetix (2012) Rs 30,107; BK0049 Veloce (2012) Rs 30,312."
+  },
+  {
+    "question": "What is the average price of Veloce bikes?",
+    "tool_calls": [
+      {
+        "tool": "average_price",
+        "args": {
+          "brand": "Veloce"
+        },
+        "output": {
+          "found": true,
+          "brand": "Veloce",
+          "listing_count": 54,
+          "average_price_inr": 63429.78
+        }
+      }
+    ],
+    "answer": "The average price for Veloce across 54 listings is Rs 63,429.78."
+  }
+]

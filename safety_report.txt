@@ -1,0 +1,12 @@
+=== SAFETY REPORT (Guards: TOOL_WHITELIST, MAX_STEPS=6, REPEATED_CALL_CHECK) ===
+
+Planner A (calls 'refund_everything') -> STOP REASON: UNKNOWN_TOOL_BLOCKED (steps=1)
+Question: Faulty test A: non-existent tool
+[Step 1] PLAN -> STOP | reason=UNKNOWN_TOOL_BLOCKED (tool='refund_everything')
+
+Planner B (repeats find_last_failed('P0007')) -> STOP REASON: REPEATED_CALL_DETECTED (steps=2)
+Question: Faulty test B: infinite repeat loop
+[Step 1] PLAN -> CALL_TOOL | tool=find_last_failed(P0007)
+[Step 1] CALL_TOOL -> OBSERVE | result={"found": true, "payer_id": "P0007", "txn_id": "TXN0299", "payee_id": "M0018", "amount_inr": 2605.64}
+[Step 1] OBSERVE -> PLAN | recorded hop 1
+[Step 2] PLAN -> STOP | reason=REPEATED_CALL_DETECTED (call=('find_last_failed', 'P0007'))

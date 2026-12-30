@@ -1,0 +1,5 @@
+version,question,steps_taken,llm_calls,seconds,final_answer
+state_machine,Where is the refund of payer P0007's last failed payment?,3,0,0.0013,Payer P0007's last failed txn TXN0299 has refund status 'PROCESSING' for Rs.2605.64.
+langchain_agent,Where is the refund of payer P0007's last failed payment?,3,4,0.0013,Payer P0007's last failed txn TXN0299 has refund status 'PROCESSING' for Rs.2605.64.
+state_machine,How much refund is due for payer P0003's last failed payment and what is its status?,3,0,0.0014,Payer P0003's last failed txn TXN0291 has refund status 'PROCESSING' for Rs.2945.44.
+langchain_agent,How much refund is due for payer P0003's last failed payment and what is its status?,3,4,0.0013,Payer P0003's last failed txn TXN0291 has refund status 'PROCESSING' for Rs.2945.44.

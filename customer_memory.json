@@ -1,0 +1,19 @@
+{
+  "rahul": {
+    "meal_type": "veg",
+    "spice_level": "medium",
+    "allergies": [
+      "nuts",
+      "peanuts"
+    ]
+  },
+  "meera": {
+    "meal_type": "veg",
+    "spice_level": "mild",
+    "allergies": [
+      "peanuts"
+    ],
+    "delivery_slot": "1 PM",
+    "notes": "prefers extra roti and less oil"
+  }
+}

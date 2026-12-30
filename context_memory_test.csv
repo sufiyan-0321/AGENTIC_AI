@@ -1,0 +1,11 @@
+query,mode,prompt_chars,memory_items_used,answer
+Send my usual,full_memory,342,5,"Got it Meera! Sending your usual tiffin (meal=veg, spice=mild, allergies=peanuts)."
+Send my usual,contextual_memory,342,5,"Got it Meera! Sending your usual tiffin (meal=veg, spice=mild, allergies=peanuts)."
+Keep my spice mild today,full_memory,353,5,"Noted for Meera (meal=veg, spice=mild, allergies=peanuts)."
+Keep my spice mild today,contextual_memory,238,1,Noted for Meera (spice=mild).
+Do I have any allergy saved?,full_memory,357,5,"Noted for Meera (meal=veg, spice=mild, allergies=peanuts)."
+Do I have any allergy saved?,contextual_memory,245,1,Noted for Meera (allergies=peanuts).
+What meal type do I prefer?,full_memory,356,5,"Noted for Meera (meal=veg, spice=mild, allergies=peanuts)."
+What meal type do I prefer?,contextual_memory,238,1,Noted for Meera (meal=veg).
+Any delivery time note?,full_memory,352,5,"Order noted for Meera (meal=veg, spice=mild, allergies=peanuts)."
+Any delivery time note?,contextual_memory,283,2,Order noted for Meera (no matching preferences yet).

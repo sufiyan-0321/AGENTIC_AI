@@ -1,0 +1,30 @@
+=== Maa Ki Rasoi Tiffin Service: Short-Term Memory (deque maxlen=5) ===
+
+Turn 1 | User: Hi, I want to order a veg lunch tiffin.
+Turn 1 | Agent: Order noted for Rahul (meal=veg).
+Turn 1 | Deque size (1/5): [{"user": "Hi, I want to order a veg lunch tiffin.", "agent": "Order noted for Rahul (meal=veg)."}]
+
+Turn 2 | User: Make it medium spice please.
+Turn 2 | Agent: Noted for Rahul (spice=medium).
+Turn 2 | Deque size (2/5): [{"user": "Hi, I want to order a veg lunch tiffin.", "agent": "Order noted for Rahul (meal=veg)."}, {"user": "Make it medium spice please.", "agent": "Noted for Rahul (spice=medium)."}]
+
+Turn 3 | User: No peanuts, I have a peanut allergy.
+Turn 3 | Agent: Noted for Rahul (allergies=nuts,peanuts).
+Turn 3 | Deque size (3/5): [{"user": "Hi, I want to order a veg lunch tiffin.", "agent": "Order noted for Rahul (meal=veg)."}, {"user": "Make it medium spice please.", "agent": "Noted for Rahul (spice=medium)."}, {"user": "No peanuts, I have a peanut allergy.", "agent": "Noted for Rahul (allergies=nuts,peanuts)."}]
+
+Turn 4 | User: Add two extra rotis today.
+Turn 4 | Agent: Noted for Rahul (no matching preferences yet).
+Turn 4 | Deque size (4/5): [{"user": "Hi, I want to order a veg lunch tiffin.", "agent": "Order noted for Rahul (meal=veg)."}, {"user": "Make it medium spice please.", "agent": "Noted for Rahul (spice=medium)."}, {"user": "No peanuts, I have a peanut allergy.", "agent": "Noted for Rahul (allergies=nuts,peanuts)."}, {"user": "Add two extra rotis today.", "agent": "Noted for Rahul (no matching preferences yet)."}]
+
+Turn 5 | User: Deliver before 1 PM.
+Turn 5 | Agent: Order noted for Rahul (no matching preferences yet).
+Turn 5 | Deque size (5/5): [{"user": "Hi, I want to order a veg lunch tiffin.", "agent": "Order noted for Rahul (meal=veg)."}, {"user": "Make it medium spice please.", "agent": "Noted for Rahul (spice=medium)."}, {"user": "No peanuts, I have a peanut allergy.", "agent": "Noted for Rahul (allergies=nuts,peanuts)."}, {"user": "Add two extra rotis today.", "agent": "Noted for Rahul (no matching preferences yet)."}, {"user": "Deliver before 1 PM.", "agent": "Order noted for Rahul (no matching preferences yet)."}]
+
+Turn 6 | User: Also pack curd if available.
+Turn 6 | Agent: Order noted for Rahul (no matching preferences yet).
+Turn 6 | Deque size (5/5): [{"user": "Make it medium spice please.", "agent": "Noted for Rahul (spice=medium)."}, {"user": "No peanuts, I have a peanut allergy.", "agent": "Noted for Rahul (allergies=nuts,peanuts)."}, {"user": "Add two extra rotis today.", "agent": "Noted for Rahul (no matching preferences yet)."}, {"user": "Deliver before 1 PM.", "agent": "Order noted for Rahul (no matching preferences yet)."}, {"user": "Also pack curd if available.", "agent": "Order noted for Rahul (no matching preferences yet)."}]
+
+Turn 7 | User: Send my usual order tomorrow too.
+Turn 7 | Agent: Got it Rahul! Sending your usual tiffin (meal=veg, spice=medium, allergies=nuts,peanuts).
+Turn 7 | Deque size (5/5): [{"user": "No peanuts, I have a peanut allergy.", "agent": "Noted for Rahul (allergies=nuts,peanuts)."}, {"user": "Add two extra rotis today.", "agent": "Noted for Rahul (no matching preferences yet)."}, {"user": "Deliver before 1 PM.", "agent": "Order noted for Rahul (no matching preferences yet)."}, {"user": "Also pack curd if available.", "agent": "Order noted for Rahul (no matching preferences yet)."}, {"user": "Send my usual order tomorrow too.", "agent": "Got it Rahul! Sending your usual tiffin (meal=veg, spice=medium, allergies=nuts,peanuts)."}]
+

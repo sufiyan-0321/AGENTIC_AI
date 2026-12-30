@@ -1,0 +1,18 @@
+=== RUN 1 (--customer meera) ===
+Customer: meera
+Message : Hi, please pack a veg thali for lunch.
+Reply   : Order noted for Meera (no matching preferences yet).
+Memory  : {"meal_type": "veg", "spice_level": null, "allergies": []}
+
+=== RUN 2 (--customer meera) ===
+Customer: meera
+Message : Make it less spicy and avoid peanuts, I am allergic to peanuts.
+Reply   : Order noted for Meera (no matching preferences yet).
+Memory  : {"meal_type": "veg", "spice_level": "mild", "allergies": ["peanuts"]}
+
+=== RUN 3 (--customer meera) ===
+Customer: meera
+Message : Send my usual dinner tiffin today.
+Reply   : Got it Meera! Sending your usual tiffin (meal=veg, spice=mild, allergies=peanuts).
+Memory  : {"meal_type": "veg", "spice_level": "mild", "allergies": ["peanuts"]}
+

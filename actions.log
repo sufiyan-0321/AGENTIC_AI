@@ -1,0 +1,12 @@
+[Q='Cost of 2 Alumni tickets on day 2 and seats then left?' | Step 1] Action: ticket_price[2, Alumni] -> {"found": true, "day": 2, "category": "Alumni", "price_inr": 650}
+[Q='Cost of 2 Alumni tickets on day 2 and seats then left?' | Step 2] Action: seats_left[2, Alumni] -> {"found": true, "day": 2, "category": "Alumni", "seats_left": 30}
+[Q='Cost of 3 Student tickets on day 1 and seats then left?' | Step 1] Action: ticket_price[1, Student] -> {"found": true, "day": 1, "category": "Student", "price_inr": 250}
+[Q='Cost of 3 Student tickets on day 1 and seats then left?' | Step 2] Action: seats_left[1, Student] -> {"found": true, "day": 1, "category": "Student", "seats_left": 78}
+[Q='Cost of 1 Guest ticket on day 3 and seats then left?' | Step 1] Action: ticket_price[3, Guest] -> {"found": true, "day": 3, "category": "Guest", "price_inr": 1000}
+[Q='Cost of 1 Guest ticket on day 3 and seats then left?' | Step 2] Action: seats_left[3, Guest] -> {"found": true, "day": 3, "category": "Guest", "seats_left": 30}
+[Q='Cost of 4 Student tickets on day 2 and seats then left?' | Step 1] Action: ticket_price[2, Student] -> {"found": true, "day": 2, "category": "Student", "price_inr": 300}
+[Q='Cost of 4 Student tickets on day 2 and seats then left?' | Step 2] Action: seats_left[2, Student] -> {"found": true, "day": 2, "category": "Student", "seats_left": 166}
+[Q='Cost of 2 Guest tickets on day 1 and seats then left?' | Step 1] Action: ticket_price[1, Guest] -> {"found": true, "day": 1, "category": "Guest", "price_inr": 900}
+[Q='Cost of 2 Guest tickets on day 1 and seats then left?' | Step 2] Action: seats_left[1, Guest] -> {"found": true, "day": 1, "category": "Guest", "seats_left": 20}
+[Q='Cost of 5 Alumni tickets on day 3 and seats then left?' | Step 1] Action: ticket_price[3, Alumni] -> {"found": true, "day": 3, "category": "Alumni", "price_inr": 700}
+[Q='Cost of 5 Alumni tickets on day 3 and seats then left?' | Step 2] Action: seats_left[3, Alumni] -> {"found": true, "day": 3, "category": "Alumni", "seats_left": 34}

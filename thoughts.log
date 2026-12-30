@@ -1,0 +1,18 @@
+[Q='Cost of 2 Alumni tickets on day 2 and seats then left?' | Step 1] Thought: I need the unit price for Alumni on day 2.
+[Q='Cost of 2 Alumni tickets on day 2 and seats then left?' | Step 2] Thought: Now I need the available seats for Alumni on day 2.
+[Q='Cost of 2 Alumni tickets on day 2 and seats then left?' | Step 3] Thought: Total cost is 2 * 650 = 1300 INR and seats left after purchase is 30 - 2 = 28.
+[Q='Cost of 3 Student tickets on day 1 and seats then left?' | Step 1] Thought: I need the unit price for Student on day 1.
+[Q='Cost of 3 Student tickets on day 1 and seats then left?' | Step 2] Thought: Now I need the available seats for Student on day 1.
+[Q='Cost of 3 Student tickets on day 1 and seats then left?' | Step 3] Thought: Total cost is 3 * 250 = 750 INR and seats left after purchase is 78 - 3 = 75.
+[Q='Cost of 1 Guest ticket on day 3 and seats then left?' | Step 1] Thought: I need the unit price for Guest on day 3.
+[Q='Cost of 1 Guest ticket on day 3 and seats then left?' | Step 2] Thought: Now I need the available seats for Guest on day 3.
+[Q='Cost of 1 Guest ticket on day 3 and seats then left?' | Step 3] Thought: Total cost is 1 * 1000 = 1000 INR and seats left after purchase is 30 - 1 = 29.
+[Q='Cost of 4 Student tickets on day 2 and seats then left?' | Step 1] Thought: I need the unit price for Student on day 2.
+[Q='Cost of 4 Student tickets on day 2 and seats then left?' | Step 2] Thought: Now I need the available seats for Student on day 2.
+[Q='Cost of 4 Student tickets on day 2 and seats then left?' | Step 3] Thought: Total cost is 4 * 300 = 1200 INR and seats left after purchase is 166 - 4 = 162.
+[Q='Cost of 2 Guest tickets on day 1 and seats then left?' | Step 1] Thought: I need the unit price for Guest on day 1.
+[Q='Cost of 2 Guest tickets on day 1 and seats then left?' | Step 2] Thought: Now I need the available seats for Guest on day 1.
+[Q='Cost of 2 Guest tickets on day 1 and seats then left?' | Step 3] Thought: Total cost is 2 * 900 = 1800 INR and seats left after purchase is 20 - 2 = 18.
+[Q='Cost of 5 Alumni tickets on day 3 and seats then left?' | Step 1] Thought: I need the unit price for Alumni on day 3.
+[Q='Cost of 5 Alumni tickets on day 3 and seats then left?' | Step 2] Thought: Now I need the available seats for Alumni on day 3.
+[Q='Cost of 5 Alumni tickets on day 3 and seats then left?' | Step 3] Thought: Total cost is 5 * 700 = 3500 INR and seats left after purchase is 34 - 5 = 29.

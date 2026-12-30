@@ -1,0 +1,10 @@
+day,category,price_inr,seats_total,seats_sold
+1,Student,250,300,222
+1,Alumni,600,120,99
+1,Guest,900,80,60
+2,Student,300,300,134
+2,Alumni,650,120,90
+2,Guest,950,80,39
+3,Student,350,300,140
+3,Alumni,700,120,86
+3,Guest,1000,80,50

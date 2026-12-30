@@ -1,0 +1,221 @@
+day,item,action,order_qty,demand,forecast,stock_before,stock_after,stockout,triggered_by,reason
+1,Sugar,SELL,0,10,11.71,40,30,0,agent,daily_sale
+1,Sugar,REORDER,47,10,11.71,30,30,0,agent,proactive_forecast_reorder
+1,Rice,SELL,0,13,14.71,40,27,0,agent,daily_sale
+1,Rice,REORDER,59,13,14.71,27,27,0,agent,proactive_forecast_reorder
+1,Cooking Oil,SELL,0,8,8.0,40,32,0,agent,daily_sale
+1,Dal,SELL,0,9,9.86,40,31,0,agent,daily_sale
+1,Tea,SELL,0,8,8.86,40,32,0,agent,daily_sale
+2,Sugar,SELL,0,11,11.57,30,19,0,agent,daily_sale
+2,Rice,SELL,0,13,14.43,27,14,0,agent,daily_sale
+2,Cooking Oil,SELL,0,10,8.29,32,22,0,agent,daily_sale
+2,Cooking Oil,REORDER,45,10,8.29,22,22,0,agent,proactive_forecast_reorder
+2,Dal,SELL,0,8,9.57,31,23,0,agent,daily_sale
+2,Dal,REORDER,45,8,9.57,23,23,0,agent,proactive_forecast_reorder
+2,Tea,SELL,0,11,9.14,32,21,0,agent,daily_sale
+2,Tea,REORDER,45,11,9.14,21,21,0,agent,proactive_forecast_reorder
+3,Sugar,RECEIVE_ORDER,47,0,0.0,19,66,0,agent,delivery_arrived
+3,Rice,RECEIVE_ORDER,59,0,0.0,14,73,0,agent,delivery_arrived
+3,Sugar,SELL,0,13,11.71,66,53,0,agent,daily_sale
+3,Rice,SELL,0,13,14.14,73,60,0,agent,daily_sale
+3,Cooking Oil,SELL,0,6,8.0,22,16,0,agent,daily_sale
+3,Dal,SELL,0,8,9.29,23,15,0,agent,daily_sale
+3,Tea,SELL,0,8,9.0,21,13,0,agent,daily_sale
+4,Cooking Oil,RECEIVE_ORDER,45,0,0.0,16,61,0,agent,delivery_arrived
+4,Dal,RECEIVE_ORDER,45,0,0.0,15,60,0,agent,delivery_arrived
+4,Tea,RECEIVE_ORDER,45,0,0.0,13,58,0,agent,delivery_arrived
+4,Sugar,SELL,0,11,11.57,53,42,0,agent,daily_sale
+4,Rice,SELL,0,17,14.43,60,43,0,agent,daily_sale
+4,Rice,REORDER,58,17,14.43,43,43,0,agent,proactive_forecast_reorder
+4,Cooking Oil,SELL,0,10,8.29,61,51,0,agent,daily_sale
+4,Dal,SELL,0,8,9.0,60,52,0,agent,daily_sale
+4,Tea,SELL,0,11,9.29,58,47,0,agent,daily_sale
+5,Sugar,SELL,0,11,11.43,42,31,0,agent,daily_sale
+5,Sugar,REORDER,46,11,11.43,31,31,0,agent,proactive_forecast_reorder
+5,Rice,SELL,0,17,14.71,43,26,0,agent,daily_sale
+5,Cooking Oil,SELL,0,9,8.43,51,42,0,agent,daily_sale
+5,Dal,SELL,0,9,8.86,52,43,0,agent,daily_sale
+5,Tea,SELL,0,10,9.43,47,37,0,agent,daily_sale
+6,Rice,RECEIVE_ORDER,58,0,0.0,26,84,0,agent,delivery_arrived
+6,Sugar,SELL,0,18,12.29,31,13,0,agent,daily_sale
+6,Rice,SELL,0,20,15.43,84,64,0,agent,daily_sale
+6,Cooking Oil,SELL,0,8,8.43,42,34,0,agent,daily_sale
+6,Dal,SELL,0,12,9.14,43,31,0,agent,daily_sale
+6,Tea,SELL,0,13,10.0,37,24,0,agent,daily_sale
+6,Tea,REORDER,45,13,10.0,24,24,0,agent,proactive_forecast_reorder
+7,Sugar,RECEIVE_ORDER,46,0,0.0,13,59,0,agent,delivery_arrived
+7,Sugar,SELL,0,16,12.86,59,43,0,agent,daily_sale
+7,Rice,SELL,0,20,16.14,64,44,0,agent,daily_sale
+7,Rice,REORDER,65,20,16.14,44,44,0,agent,proactive_forecast_reorder
+7,Cooking Oil,SELL,0,9,8.57,34,25,0,agent,daily_sale
+7,Cooking Oil,REORDER,45,9,8.57,25,25,0,agent,proactive_forecast_reorder
+7,Dal,SELL,0,12,9.43,31,19,0,agent,daily_sale
+7,Dal,REORDER,45,12,9.43,19,19,0,agent,proactive_forecast_reorder
+7,Tea,SELL,0,12,10.43,24,12,0,agent,daily_sale
+8,Tea,RECEIVE_ORDER,45,0,0.0,12,57,0,agent,delivery_arrived
+8,Sugar,SELL,0,10,12.86,43,33,0,agent,daily_sale
+8,Sugar,REORDER,51,10,12.86,33,33,0,agent,proactive_forecast_reorder
+8,Rice,SELL,0,13,16.14,44,31,0,agent,daily_sale
+8,Cooking Oil,SELL,0,9,8.71,25,16,0,agent,daily_sale
+8,Dal,SELL,0,8,9.29,19,11,0,agent,daily_sale
+8,Tea,SELL,0,9,10.57,57,48,0,agent,daily_sale
+9,Rice,RECEIVE_ORDER,65,0,0.0,31,96,0,agent,delivery_arrived
+9,Cooking Oil,RECEIVE_ORDER,45,0,0.0,16,61,0,agent,delivery_arrived
+9,Dal,RECEIVE_ORDER,45,0,0.0,11,56,0,agent,delivery_arrived
+9,Sugar,SELL,0,12,13.0,33,21,0,agent,daily_sale
+9,Rice,SELL,0,17,16.71,96,79,0,agent,daily_sale
+9,Cooking Oil,SELL,0,8,8.43,61,53,0,agent,daily_sale
+9,Dal,SELL,0,8,9.29,56,48,0,agent,daily_sale
+9,Tea,SELL,0,10,10.43,48,38,0,agent,daily_sale
+10,Sugar,RECEIVE_ORDER,51,0,0.0,21,72,0,agent,delivery_arrived
+10,Sugar,SELL,0,14,13.14,72,58,0,agent,daily_sale
+10,Rice,SELL,0,13,16.71,79,66,0,agent,daily_sale
+10,Cooking Oil,SELL,0,9,8.86,53,44,0,agent,daily_sale
+10,Dal,SELL,0,8,9.29,48,40,0,agent,daily_sale
+10,Tea,SELL,0,11,10.86,38,27,0,agent,daily_sale
+10,Tea,REORDER,45,11,10.86,27,27,0,agent,proactive_forecast_reorder
+11,Sugar,SELL,0,12,13.29,58,46,0,agent,daily_sale
+11,Rice,SELL,0,17,16.71,66,49,0,agent,daily_sale
+11,Rice,REORDER,67,17,16.71,49,49,0,agent,proactive_forecast_reorder
+11,Cooking Oil,SELL,0,8,8.57,44,36,0,agent,daily_sale
+11,Dal,SELL,0,12,9.86,40,28,0,agent,daily_sale
+11,Dal,REORDER,45,12,9.86,28,28,0,agent,proactive_forecast_reorder
+11,Tea,SELL,0,8,10.43,27,19,0,agent,daily_sale
+12,Tea,RECEIVE_ORDER,45,0,0.0,19,64,0,agent,delivery_arrived
+12,Sugar,SELL,0,36,16.86,46,10,0,agent,day12_sugar_spike
+12,Sugar,REORDER,67,36,16.86,10,10,0,agent,reactive_day12_spike
+12,Rice,SELL,0,13,16.14,49,36,0,agent,daily_sale
+12,Cooking Oil,SELL,0,7,8.29,36,29,0,agent,daily_sale
+12,Dal,SELL,0,10,10.0,28,18,0,agent,daily_sale
+12,Tea,SELL,0,7,10.0,64,57,0,agent,daily_sale
+13,Rice,RECEIVE_ORDER,67,0,0.0,36,103,0,agent,delivery_arrived
+13,Dal,RECEIVE_ORDER,45,0,0.0,18,63,0,agent,delivery_arrived
+13,Sugar,SELL,0,14,16.29,10,0,1,agent,daily_sale
+13,Rice,SELL,0,17,15.71,103,86,0,agent,daily_sale
+13,Cooking Oil,SELL,0,12,8.86,29,17,0,agent,daily_sale
+13,Cooking Oil,REORDER,45,12,8.86,17,17,0,agent,proactive_forecast_reorder
+13,Dal,SELL,0,13,10.14,63,50,0,agent,daily_sale
+13,Tea,SELL,0,13,10.0,57,44,0,agent,daily_sale
+14,Sugar,RECEIVE_ORDER,67,0,0.0,0,67,0,agent,delivery_arrived
+14,Sugar,SELL,0,16,16.29,67,51,0,agent,daily_sale
+14,Rice,SELL,0,18,15.43,86,68,0,agent,daily_sale
+14,Cooking Oil,SELL,0,10,9.0,17,7,0,agent,daily_sale
+14,Dal,SELL,0,13,10.29,50,37,0,agent,daily_sale
+14,Tea,SELL,0,10,9.71,44,34,0,agent,daily_sale
+15,Cooking Oil,RECEIVE_ORDER,45,0,0.0,7,52,0,agent,delivery_arrived
+15,Sugar,SELL,0,12,16.57,51,39,0,agent,daily_sale
+15,Sugar,REORDER,66,12,16.57,39,39,0,agent,proactive_forecast_reorder
+15,Rice,SELL,0,13,15.43,68,55,0,agent,daily_sale
+15,Cooking Oil,SELL,0,10,9.14,52,42,0,agent,daily_sale
+15,Dal,SELL,0,9,10.43,37,28,0,agent,daily_sale
+15,Dal,REORDER,45,9,10.43,28,28,0,agent,proactive_forecast_reorder
+15,Tea,SELL,0,11,10.0,34,23,0,agent,daily_sale
+15,Tea,REORDER,45,11,10.0,23,23,0,agent,proactive_forecast_reorder
+16,Sugar,SELL,0,11,16.43,39,28,0,agent,daily_sale
+16,Rice,SELL,0,14,15.0,55,41,0,agent,daily_sale
+16,Rice,REORDER,60,14,15.0,41,41,0,agent,proactive_forecast_reorder
+16,Cooking Oil,SELL,0,9,9.29,42,33,0,agent,daily_sale
+16,Dal,SELL,0,11,10.86,28,17,0,agent,daily_sale
+16,Tea,SELL,0,9,9.86,23,14,0,agent,daily_sale
+17,Sugar,RECEIVE_ORDER,66,0,0.0,28,94,0,agent,delivery_arrived
+17,Dal,RECEIVE_ORDER,45,0,0.0,17,62,0,agent,delivery_arrived
+17,Tea,RECEIVE_ORDER,45,0,0.0,14,59,0,agent,delivery_arrived
+17,Sugar,SELL,0,14,16.43,94,80,0,agent,daily_sale
+17,Rice,SELL,0,14,15.14,41,27,0,agent,daily_sale
+17,Cooking Oil,SELL,0,8,9.14,33,25,0,agent,daily_sale
+17,Cooking Oil,REORDER,45,8,9.14,25,25,0,agent,proactive_forecast_reorder
+17,Dal,SELL,0,8,10.86,62,54,0,agent,daily_sale
+17,Tea,SELL,0,8,9.43,59,51,0,agent,daily_sale
+18,Rice,RECEIVE_ORDER,60,0,0.0,27,87,0,agent,delivery_arrived
+18,Sugar,SELL,0,10,16.14,80,70,0,agent,daily_sale
+18,Rice,SELL,0,15,14.86,87,72,0,agent,daily_sale
+18,Cooking Oil,SELL,0,9,9.29,25,16,0,agent,daily_sale
+18,Dal,SELL,0,10,10.57,54,44,0,agent,daily_sale
+18,Tea,SELL,0,7,9.29,51,44,0,agent,daily_sale
+19,Cooking Oil,RECEIVE_ORDER,45,0,0.0,16,61,0,agent,delivery_arrived
+19,Sugar,SELL,0,11,12.57,70,59,0,agent,daily_sale
+19,Rice,SELL,0,17,15.43,72,55,0,agent,daily_sale
+19,Cooking Oil,SELL,0,8,9.43,61,53,0,agent,daily_sale
+19,Dal,SELL,0,9,10.43,44,35,0,agent,daily_sale
+19,Tea,SELL,0,10,9.71,44,34,0,agent,daily_sale
+20,Sugar,SELL,0,17,13.0,59,42,0,agent,daily_sale
+20,Rice,SELL,0,21,16.0,55,34,0,agent,daily_sale
+20,Rice,REORDER,64,21,16.0,34,34,0,agent,proactive_forecast_reorder
+20,Cooking Oil,SELL,0,9,9.0,53,44,0,agent,daily_sale
+20,Dal,SELL,0,13,10.43,35,22,0,agent,daily_sale
+20,Dal,REORDER,45,13,10.43,22,22,0,agent,proactive_forecast_reorder
+20,Tea,SELL,0,10,9.29,34,24,0,agent,daily_sale
+20,Tea,REORDER,45,10,9.29,24,24,0,agent,proactive_forecast_reorder
+21,Sugar,SELL,0,14,12.71,42,28,0,agent,daily_sale
+21,Sugar,REORDER,51,14,12.71,28,28,0,agent,proactive_forecast_reorder
+21,Rice,SELL,0,22,16.57,34,12,0,agent,daily_sale
+21,Cooking Oil,SELL,0,13,9.43,44,31,0,agent,daily_sale
+21,Dal,SELL,0,13,10.43,22,9,0,agent,daily_sale
+21,Tea,SELL,0,14,9.86,24,10,0,agent,daily_sale
+22,Rice,RECEIVE_ORDER,64,0,0.0,12,76,0,agent,delivery_arrived
+22,Dal,RECEIVE_ORDER,45,0,0.0,9,54,0,agent,delivery_arrived
+22,Tea,RECEIVE_ORDER,45,0,0.0,10,55,0,agent,delivery_arrived
+22,Sugar,SELL,0,13,12.86,28,15,0,agent,daily_sale
+22,Rice,SELL,0,17,17.14,76,59,0,agent,daily_sale
+22,Cooking Oil,SELL,0,9,9.29,31,22,0,agent,daily_sale
+22,Cooking Oil,REORDER,45,9,9.29,22,22,0,agent,proactive_forecast_reorder
+22,Dal,SELL,0,10,10.57,54,44,0,agent,daily_sale
+22,Tea,SELL,0,8,9.43,55,47,0,agent,daily_sale
+23,Sugar,RECEIVE_ORDER,51,0,0.0,15,66,0,agent,delivery_arrived
+23,Sugar,SELL,0,11,12.86,66,55,0,agent,daily_sale
+23,Rice,SELL,0,17,17.57,59,42,0,agent,daily_sale
+23,Rice,REORDER,70,17,17.57,42,42,0,agent,proactive_forecast_reorder
+23,Cooking Oil,SELL,0,9,9.29,22,13,0,agent,daily_sale
+23,Dal,SELL,0,8,10.14,44,36,0,agent,daily_sale
+23,Tea,SELL,0,7,9.14,47,40,0,agent,daily_sale
+24,Cooking Oil,RECEIVE_ORDER,45,0,0.0,13,58,0,agent,delivery_arrived
+24,Sugar,SELL,0,10,12.29,55,45,0,agent,daily_sale
+24,Rice,SELL,0,14,17.57,42,28,0,agent,daily_sale
+24,Cooking Oil,SELL,0,7,9.14,58,51,0,agent,daily_sale
+24,Dal,SELL,0,11,10.57,36,25,0,agent,daily_sale
+24,Dal,REORDER,45,11,10.57,25,25,0,agent,proactive_forecast_reorder
+24,Tea,SELL,0,11,9.57,40,29,0,agent,daily_sale
+25,Rice,RECEIVE_ORDER,70,0,0.0,28,98,0,agent,delivery_arrived
+25,Sugar,SELL,0,10,12.29,45,35,0,agent,daily_sale
+25,Sugar,REORDER,49,10,12.29,35,35,0,agent,proactive_forecast_reorder
+25,Rice,SELL,0,16,17.71,98,82,0,agent,daily_sale
+25,Cooking Oil,SELL,0,9,9.14,51,42,0,agent,daily_sale
+25,Dal,SELL,0,12,10.86,25,13,0,agent,daily_sale
+25,Tea,SELL,0,10,10.0,29,19,0,agent,daily_sale
+25,Tea,REORDER,45,10,10.0,19,19,0,agent,proactive_forecast_reorder
+26,Dal,RECEIVE_ORDER,45,0,0.0,13,58,0,agent,delivery_arrived
+26,Sugar,SELL,0,14,12.71,35,21,0,agent,daily_sale
+26,Rice,SELL,0,15,17.43,82,67,0,agent,daily_sale
+26,Cooking Oil,SELL,0,10,9.43,42,32,0,agent,daily_sale
+26,Dal,SELL,0,8,10.71,58,50,0,agent,daily_sale
+26,Tea,SELL,0,7,9.57,19,12,0,agent,daily_sale
+27,Sugar,RECEIVE_ORDER,49,0,0.0,21,70,0,agent,delivery_arrived
+27,Tea,RECEIVE_ORDER,45,0,0.0,12,57,0,agent,delivery_arrived
+27,Sugar,SELL,0,18,12.86,70,52,0,agent,daily_sale
+27,Rice,SELL,0,20,17.29,67,47,0,agent,daily_sale
+27,Rice,REORDER,69,20,17.29,47,47,0,agent,proactive_forecast_reorder
+27,Cooking Oil,SELL,0,10,9.57,32,22,0,agent,daily_sale
+27,Cooking Oil,REORDER,45,10,9.57,22,22,0,agent,proactive_forecast_reorder
+27,Dal,SELL,0,10,10.29,50,40,0,agent,daily_sale
+27,Tea,SELL,0,12,9.86,57,45,0,agent,daily_sale
+28,Sugar,SELL,0,17,13.29,52,35,0,agent,daily_sale
+28,Sugar,REORDER,53,17,13.29,35,35,0,agent,proactive_forecast_reorder
+28,Rice,SELL,0,18,16.71,47,29,0,agent,daily_sale
+28,Cooking Oil,SELL,0,12,9.43,22,10,0,agent,daily_sale
+28,Dal,SELL,0,10,9.86,40,30,0,agent,daily_sale
+28,Tea,SELL,0,12,9.57,45,33,0,agent,daily_sale
+29,Rice,RECEIVE_ORDER,69,0,0.0,29,98,0,agent,delivery_arrived
+29,Cooking Oil,RECEIVE_ORDER,45,0,0.0,10,55,0,agent,delivery_arrived
+29,Sugar,SELL,0,14,13.43,35,21,0,agent,daily_sale
+29,Rice,SELL,0,14,16.29,98,84,0,agent,daily_sale
+29,Cooking Oil,SELL,0,10,9.57,55,45,0,agent,daily_sale
+29,Dal,SELL,0,8,9.57,30,22,0,agent,daily_sale
+29,Dal,REORDER,45,8,9.57,22,22,0,agent,proactive_forecast_reorder
+29,Tea,SELL,0,9,9.71,33,24,0,agent,daily_sale
+29,Tea,REORDER,45,9,9.71,24,24,0,agent,proactive_forecast_reorder
+30,Sugar,RECEIVE_ORDER,53,0,0.0,21,74,0,agent,delivery_arrived
+30,Sugar,SELL,0,14,13.86,74,60,0,agent,daily_sale
+30,Rice,SELL,0,17,16.29,84,67,0,agent,daily_sale
+30,Cooking Oil,SELL,0,7,9.29,45,38,0,agent,daily_sale
+30,Dal,SELL,0,9,9.71,22,13,0,agent,daily_sale
+30,Tea,SELL,0,9,10.0,24,15,0,agent,daily_sale

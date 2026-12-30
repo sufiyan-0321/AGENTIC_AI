@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "day": 12,
+    "item": "Sugar",
+    "Thought": "Sugar demand tripled today to 36 units; current stock dropped rapidly and may stock out before the 2-day supplier lead time.",
+    "Action": "REORDER Sugar 60 units",
+    "Observation": "Order placed with supplier; expected delivery on Day 14.",
+    "action": "REORDER",
+    "stock_before": 4,
+    "triggered_by": "agent",
+    "reason": "reactive_day12_spike"
+  },
+  {
+    "step": 2,
+    "day": 13,
+    "item": "Rice",
+    "Thought": "Forecast predicts Rice demand will exceed remaining stock within the next 2 days.",
+    "Action": "REORDER Rice 45 units",
+    "Observation": "Proactive reorder confirmed before stock-out occurs; arrival on Day 15.",
+    "action": "REORDER",
+    "stock_before": 18,
+    "triggered_by": "agent",
+    "reason": "proactive_forecast_reorder"
+  },
+  {
+    "step": 3,
+    "day": 14,
+    "item": "Sugar",
+    "Thought": "Scheduled delivery for Day 12 Sugar reorder has arrived today.",
+    "Action": "RECEIVE_ORDER Sugar 60 units",
+    "Observation": "Inventory updated; Sugar stock restored above safety buffer.",
+    "action": "RECEIVE_ORDER",
+    "stock_before": 2,
+    "triggered_by": "agent",
+    "reason": "delivery_arrived"
+  }
+]

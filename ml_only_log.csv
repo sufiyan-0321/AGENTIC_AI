@@ -1,0 +1,170 @@
+day,item,action,order_qty,demand,forecast,stock_before,stock_after,stockout,triggered_by,reason
+1,Sugar,SELL,0,10,12.98,40,30,0,human,daily_sale
+1,Rice,SELL,0,13,14.8,40,27,0,human,daily_sale
+1,Cooking Oil,SELL,0,8,8.25,40,32,0,human,daily_sale
+1,Dal,SELL,0,9,8.45,40,31,0,human,daily_sale
+1,Tea,SELL,0,8,9.1,40,32,0,human,daily_sale
+2,Sugar,SELL,0,11,12.99,30,19,0,human,daily_sale
+2,Rice,SELL,0,13,15.41,27,14,0,human,daily_sale
+2,Cooking Oil,SELL,0,10,7.68,32,22,0,human,daily_sale
+2,Dal,SELL,0,8,8.73,31,23,0,human,daily_sale
+2,Tea,SELL,0,11,9.39,32,21,0,human,daily_sale
+3,Sugar,SELL,0,13,12.39,19,6,0,human,daily_sale
+3,Rice,SELL,0,13,15.15,14,1,0,human,daily_sale
+3,Cooking Oil,SELL,0,6,8.3,22,16,0,human,daily_sale
+3,Dal,SELL,0,8,9.78,23,15,0,human,daily_sale
+3,Tea,SELL,0,8,9.28,21,13,0,human,daily_sale
+4,Sugar,SELL,0,11,12.03,6,0,1,human,daily_sale
+4,Rice,SELL,0,17,15.4,1,0,1,human,daily_sale
+4,Cooking Oil,SELL,0,10,8.04,16,6,0,human,daily_sale
+4,Dal,SELL,0,8,11.34,15,7,0,human,daily_sale
+4,Tea,SELL,0,11,7.62,13,2,0,human,daily_sale
+5,Sugar,SELL,0,11,17.08,0,0,1,human,daily_sale
+5,Rice,SELL,0,17,20.7,0,0,1,human,daily_sale
+5,Cooking Oil,SELL,0,9,10.17,6,0,1,human,daily_sale
+5,Dal,SELL,0,9,14.67,7,0,1,human,daily_sale
+5,Tea,SELL,0,10,10.49,2,0,1,human,daily_sale
+6,Sugar,SELL,0,18,17.31,0,0,1,human,daily_sale
+6,Rice,SELL,0,20,21.73,0,0,1,human,daily_sale
+6,Cooking Oil,SELL,0,8,11.01,0,0,1,human,daily_sale
+6,Dal,SELL,0,12,14.39,0,0,1,human,daily_sale
+6,Tea,SELL,0,13,13.41,0,0,1,human,daily_sale
+7,Sugar,SELL,0,16,11.07,0,0,1,human,daily_sale
+7,Sugar,REORDER,77,16,11.07,0,0,1,human,weekly_human_reorder
+7,Rice,SELL,0,20,15.12,0,0,1,human,daily_sale
+7,Rice,REORDER,106,20,15.12,0,0,1,human,weekly_human_reorder
+7,Cooking Oil,SELL,0,9,6.89,0,0,1,human,daily_sale
+7,Cooking Oil,REORDER,48,9,6.89,0,0,1,human,weekly_human_reorder
+7,Dal,SELL,0,12,10.33,0,0,1,human,daily_sale
+7,Dal,REORDER,72,12,10.33,0,0,1,human,weekly_human_reorder
+7,Tea,SELL,0,12,7.63,0,0,1,human,daily_sale
+7,Tea,REORDER,53,12,7.63,0,0,1,human,weekly_human_reorder
+8,Sugar,SELL,0,10,11.66,0,0,1,human,daily_sale
+8,Rice,SELL,0,13,14.6,0,0,1,human,daily_sale
+8,Cooking Oil,SELL,0,9,6.78,0,0,1,human,daily_sale
+8,Dal,SELL,0,8,8.64,0,0,1,human,daily_sale
+8,Tea,SELL,0,9,8.9,0,0,1,human,daily_sale
+9,Sugar,SELL,0,12,12.46,77,65,0,human,daily_sale
+9,Rice,SELL,0,17,15.11,106,89,0,human,daily_sale
+9,Cooking Oil,SELL,0,8,8.42,48,40,0,human,daily_sale
+9,Dal,SELL,0,8,8.73,72,64,0,human,daily_sale
+9,Tea,SELL,0,10,9.27,53,43,0,human,daily_sale
+10,Sugar,SELL,0,14,13.19,65,51,0,human,daily_sale
+10,Rice,SELL,0,13,16.98,89,76,0,human,daily_sale
+10,Cooking Oil,SELL,0,9,10.74,40,31,0,human,daily_sale
+10,Dal,SELL,0,8,9.78,64,56,0,human,daily_sale
+10,Tea,SELL,0,11,8.88,43,32,0,human,daily_sale
+11,Sugar,SELL,0,12,13.18,51,39,0,human,daily_sale
+11,Rice,SELL,0,17,19.26,76,59,0,human,daily_sale
+11,Cooking Oil,SELL,0,8,11.38,31,23,0,human,daily_sale
+11,Dal,SELL,0,12,10.74,56,44,0,human,daily_sale
+11,Tea,SELL,0,8,6.76,32,24,0,human,daily_sale
+12,Sugar,SELL,0,36,25.59,39,3,0,human,daily_sale
+12,Rice,SELL,0,13,21.03,59,46,0,human,daily_sale
+12,Cooking Oil,SELL,0,7,10.28,23,16,0,human,daily_sale
+12,Dal,SELL,0,10,14.14,44,34,0,human,daily_sale
+12,Tea,SELL,0,7,12.61,24,17,0,human,daily_sale
+13,Sugar,SELL,0,14,29.29,3,0,1,human,daily_sale
+13,Rice,SELL,0,17,21.07,46,29,0,human,daily_sale
+13,Cooking Oil,SELL,0,12,10.62,16,4,0,human,daily_sale
+13,Dal,SELL,0,13,13.25,34,21,0,human,daily_sale
+13,Tea,SELL,0,13,13.41,17,4,0,human,daily_sale
+14,Sugar,SELL,0,16,25.49,0,0,1,human,daily_sale
+14,Sugar,REORDER,178,16,25.49,0,0,1,human,weekly_human_reorder
+14,Rice,SELL,0,18,15.13,29,11,0,human,daily_sale
+14,Rice,REORDER,95,18,15.13,11,11,0,human,weekly_human_reorder
+14,Cooking Oil,SELL,0,10,7.06,4,0,1,human,daily_sale
+14,Cooking Oil,REORDER,49,10,7.06,0,0,1,human,weekly_human_reorder
+14,Dal,SELL,0,13,10.1,21,8,0,human,daily_sale
+14,Dal,REORDER,63,13,10.1,8,8,0,human,weekly_human_reorder
+14,Tea,SELL,0,10,8.47,4,0,1,human,daily_sale
+14,Tea,REORDER,59,10,8.47,0,0,1,human,weekly_human_reorder
+15,Sugar,SELL,0,12,18.9,0,0,1,human,daily_sale
+15,Rice,SELL,0,13,14.8,11,0,1,human,daily_sale
+15,Cooking Oil,SELL,0,10,7.2,0,0,1,human,daily_sale
+15,Dal,SELL,0,9,8.42,8,0,1,human,daily_sale
+15,Tea,SELL,0,11,8.49,0,0,1,human,daily_sale
+16,Sugar,SELL,0,11,18.24,178,167,0,human,daily_sale
+16,Rice,SELL,0,14,15.41,95,81,0,human,daily_sale
+16,Cooking Oil,SELL,0,9,8.31,49,40,0,human,daily_sale
+16,Dal,SELL,0,11,11.31,63,52,0,human,daily_sale
+16,Tea,SELL,0,9,9.93,59,50,0,human,daily_sale
+17,Sugar,SELL,0,14,19.07,167,153,0,human,daily_sale
+17,Rice,SELL,0,14,15.15,81,67,0,human,daily_sale
+17,Cooking Oil,SELL,0,8,8.11,40,32,0,human,daily_sale
+17,Dal,SELL,0,8,11.13,52,44,0,human,daily_sale
+17,Tea,SELL,0,8,9.85,50,42,0,human,daily_sale
+18,Sugar,SELL,0,10,21.98,153,143,0,human,daily_sale
+18,Rice,SELL,0,15,15.4,67,52,0,human,daily_sale
+18,Cooking Oil,SELL,0,9,9.5,32,23,0,human,daily_sale
+18,Dal,SELL,0,10,12.12,44,34,0,human,daily_sale
+18,Tea,SELL,0,7,7.62,42,35,0,human,daily_sale
+19,Sugar,SELL,0,11,15.44,143,132,0,human,daily_sale
+19,Rice,SELL,0,17,22.2,52,35,0,human,daily_sale
+19,Cooking Oil,SELL,0,8,10.88,23,15,0,human,daily_sale
+19,Dal,SELL,0,9,14.19,34,25,0,human,daily_sale
+19,Tea,SELL,0,10,12.59,35,25,0,human,daily_sale
+20,Sugar,SELL,0,17,16.74,132,115,0,human,daily_sale
+20,Rice,SELL,0,21,20.21,35,14,0,human,daily_sale
+20,Cooking Oil,SELL,0,9,11.65,15,6,0,human,daily_sale
+20,Dal,SELL,0,13,13.46,25,12,0,human,daily_sale
+20,Tea,SELL,0,10,12.54,25,15,0,human,daily_sale
+21,Sugar,SELL,0,14,11.16,115,101,0,human,daily_sale
+21,Rice,SELL,0,22,16.18,14,0,1,human,daily_sale
+21,Rice,REORDER,113,22,16.18,0,0,1,human,weekly_human_reorder
+21,Cooking Oil,SELL,0,13,8.0,6,0,1,human,daily_sale
+21,Cooking Oil,REORDER,56,13,8.0,0,0,1,human,weekly_human_reorder
+21,Dal,SELL,0,13,10.31,12,0,1,human,daily_sale
+21,Dal,REORDER,72,13,10.31,0,0,1,human,weekly_human_reorder
+21,Tea,SELL,0,14,8.88,15,1,0,human,daily_sale
+21,Tea,REORDER,61,14,8.88,1,1,0,human,weekly_human_reorder
+22,Sugar,SELL,0,13,11.66,101,88,0,human,daily_sale
+22,Rice,SELL,0,17,15.73,0,0,1,human,daily_sale
+22,Cooking Oil,SELL,0,9,7.88,0,0,1,human,daily_sale
+22,Dal,SELL,0,10,10.09,0,0,1,human,daily_sale
+22,Tea,SELL,0,8,9.45,1,0,1,human,daily_sale
+23,Sugar,SELL,0,11,11.91,88,77,0,human,daily_sale
+23,Rice,SELL,0,17,13.6,113,96,0,human,daily_sale
+23,Cooking Oil,SELL,0,9,8.31,56,47,0,human,daily_sale
+23,Dal,SELL,0,8,8.54,72,64,0,human,daily_sale
+23,Tea,SELL,0,7,9.39,61,54,0,human,daily_sale
+24,Sugar,SELL,0,10,12.39,77,67,0,human,daily_sale
+24,Rice,SELL,0,14,17.17,96,82,0,human,daily_sale
+24,Cooking Oil,SELL,0,7,8.11,47,40,0,human,daily_sale
+24,Dal,SELL,0,11,12.11,64,53,0,human,daily_sale
+24,Tea,SELL,0,11,10.88,54,43,0,human,daily_sale
+25,Sugar,SELL,0,10,12.03,67,57,0,human,daily_sale
+25,Rice,SELL,0,16,15.07,82,66,0,human,daily_sale
+25,Cooking Oil,SELL,0,9,9.78,40,31,0,human,daily_sale
+25,Dal,SELL,0,12,11.81,53,41,0,human,daily_sale
+25,Tea,SELL,0,10,10.48,43,33,0,human,daily_sale
+26,Sugar,SELL,0,14,15.93,57,43,0,human,daily_sale
+26,Rice,SELL,0,15,20.35,66,51,0,human,daily_sale
+26,Cooking Oil,SELL,0,10,10.88,31,21,0,human,daily_sale
+26,Dal,SELL,0,8,15.49,41,33,0,human,daily_sale
+26,Tea,SELL,0,7,10.51,33,26,0,human,daily_sale
+27,Sugar,SELL,0,18,16.27,43,25,0,human,daily_sale
+27,Rice,SELL,0,20,21.39,51,31,0,human,daily_sale
+27,Cooking Oil,SELL,0,10,10.89,21,11,0,human,daily_sale
+27,Dal,SELL,0,10,13.3,33,23,0,human,daily_sale
+27,Tea,SELL,0,12,13.57,26,14,0,human,daily_sale
+28,Sugar,SELL,0,17,13.02,25,8,0,human,daily_sale
+28,Sugar,REORDER,83,17,13.02,8,8,0,human,weekly_human_reorder
+28,Rice,SELL,0,18,14.62,31,13,0,human,daily_sale
+28,Rice,REORDER,89,18,14.62,13,13,0,human,weekly_human_reorder
+28,Cooking Oil,SELL,0,12,8.0,11,0,1,human,daily_sale
+28,Cooking Oil,REORDER,56,12,8.0,0,0,1,human,weekly_human_reorder
+28,Dal,SELL,0,10,10.14,23,13,0,human,daily_sale
+28,Dal,REORDER,58,10,10.14,13,13,0,human,weekly_human_reorder
+28,Tea,SELL,0,12,9.05,14,2,0,human,daily_sale
+28,Tea,REORDER,61,12,9.05,2,2,0,human,weekly_human_reorder
+29,Sugar,SELL,0,14,12.31,8,0,1,human,daily_sale
+29,Rice,SELL,0,14,14.92,13,0,1,human,daily_sale
+29,Cooking Oil,SELL,0,10,8.63,0,0,1,human,daily_sale
+29,Dal,SELL,0,8,8.64,13,5,0,human,daily_sale
+29,Tea,SELL,0,9,8.41,2,0,1,human,daily_sale
+30,Sugar,SELL,0,14,11.27,83,69,0,human,daily_sale
+30,Rice,SELL,0,17,15.61,89,72,0,human,daily_sale
+30,Cooking Oil,SELL,0,7,8.31,56,49,0,human,daily_sale
+30,Dal,SELL,0,9,8.73,63,54,0,human,daily_sale
+30,Tea,SELL,0,9,8.89,61,52,0,human,daily_sale

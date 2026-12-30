@@ -1,0 +1,11 @@
+case_id,source,input,expected_total
+bill_01.jpg,image,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/bill_01.jpg,485
+bill_02.jpg,image,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/bill_02.jpg,320
+bill_03.jpg,image,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/bill_03.jpg,650
+voice_01.wav,audio,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/voice_01.wav,120
+voice_02.wav,audio,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/voice_02.wav,250
+voice_03.wav,audio,/Users/sufiyan/Desktop/agentic assignment/s13_expense_multimodal/voice_03.wav,310
+text_01,text,recharged metro card for 200 rupees,200
+text_02,text,spent 180 on coffee at cafe,180
+text_03,text,paid 75 rupees for project printouts,75
+text_04,text,bought fruits worth 140 rupees,140

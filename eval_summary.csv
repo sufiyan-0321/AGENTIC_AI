@@ -1,0 +1,4 @@
+metric,value
+accuracy,1.0
+task_completion_rate,1.0
+avg_tool_calls_per_case,2.0

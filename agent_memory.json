@@ -1,0 +1,66 @@
+[
+  {
+    "user_input": "Prepare a Friday parent-call list for batch A",
+    "batch": "A",
+    "flagged_count": 14,
+    "flagged_ids": [
+      "S005",
+      "S006",
+      "S007",
+      "S010",
+      "S012",
+      "S014",
+      "S015",
+      "S018",
+      "S020",
+      "S021",
+      "S024",
+      "S025",
+      "S028",
+      "S030"
+    ],
+    "rain_checked": false
+  },
+  {
+    "user_input": "List batch B students with overdue fees",
+    "batch": "B",
+    "flagged_count": 12,
+    "flagged_ids": [
+      "S035",
+      "S036",
+      "S040",
+      "S042",
+      "S045",
+      "S048",
+      "S049",
+      "S050",
+      "S054",
+      "S055",
+      "S056",
+      "S060"
+    ],
+    "rain_checked": false
+  },
+  {
+    "user_input": "Check rain forecast for Mumbai and low-mark students in batch A",
+    "batch": "A",
+    "flagged_count": 14,
+    "flagged_ids": [
+      "S005",
+      "S006",
+      "S007",
+      "S010",
+      "S012",
+      "S014",
+      "S015",
+      "S018",
+      "S020",
+      "S021",
+      "S024",
+      "S025",
+      "S028",
+      "S030"
+    ],
+    "rain_checked": true
+  }
+]

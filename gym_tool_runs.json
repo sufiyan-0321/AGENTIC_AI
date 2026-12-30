@@ -1,0 +1,158 @@
+[
+  {
+    "question": "What is the freeze policy for a 6-month membership?",
+    "plan": [
+      "search_policy"
+    ],
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "What is the freeze policy for a 6-month membership?"
+        },
+        "top_chunk": "Membership Freeze Rules: Members on 6-month or 12-month plans may freeze their membership once per year for up to 30 days due to medical or travel reasons. A written request must be submitted at least 7 days in advance. 1-month plans cannot be frozen."
+      }
+    ],
+    "final_answer": "Membership Freeze Rules: Members on 6-month or 12-month plans may freeze their membership once per year for up to 30 days due to medical or travel reasons. A written request must be submitted at least 7 days in advance. 1-month plans cannot be frozen."
+  },
+  {
+    "question": "How many free guest passes do members receive each month?",
+    "plan": [
+      "search_policy"
+    ],
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "How many free guest passes do members receive each month?"
+        },
+        "top_chunk": "Guest Passes Policy: Each active member receives 2 free guest passes per month. Guests must be at least 18 years old, carry a valid government photo ID, and sign a liability waiver at the front desk. Additional guest visits cost Rs 400 per day."
+      }
+    ],
+    "final_answer": "Guest Passes Policy: Each active member receives 2 free guest passes per month. Guests must be at least 18 years old, carry a valid government photo ID, and sign a liability waiver at the front desk. Additional guest visits cost Rs 400 per day."
+  },
+  {
+    "question": "Calculate the total fee for a 12-month plan with 10% discount and 18% GST.",
+    "plan": [
+      "fee_calculator"
+    ],
+    "tool_calls": [
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 12,
+          "discount_pct": 10.0,
+          "gst_pct": 18.0
+        },
+        "result": {
+          "plan_months": 12,
+          "base_fee_inr": 19500.0,
+          "discount_pct": 10.0,
+          "discount_inr": 1950.0,
+          "after_discount_inr": 17550.0,
+          "gst_pct": 18.0,
+          "gst_inr": 3159.0,
+          "total_fee_inr": 20709.0
+        }
+      }
+    ],
+    "final_answer": "Total fee for 12-month plan (discount 10.0%, GST 18.0%) = Rs 20,709.00."
+  },
+  {
+    "question": "Calculate the total fee for a 3-month plan with 0% discount and 18% GST.",
+    "plan": [
+      "fee_calculator"
+    ],
+    "tool_calls": [
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 3,
+          "discount_pct": 0.0,
+          "gst_pct": 18.0
+        },
+        "result": {
+          "plan_months": 3,
+          "base_fee_inr": 6500.0,
+          "discount_pct": 0.0,
+          "discount_inr": 0.0,
+          "after_discount_inr": 6500.0,
+          "gst_pct": 18.0,
+          "gst_inr": 1170.0,
+          "total_fee_inr": 7670.0
+        }
+      }
+    ],
+    "final_answer": "Total fee for 3-month plan (discount 0.0%, GST 18.0%) = Rs 7,670.00."
+  },
+  {
+    "question": "What is the cancellation policy and total cost of a 6-month plan with 10% discount and 18% GST?",
+    "plan": [
+      "search_policy",
+      "fee_calculator"
+    ],
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "What is the cancellation policy and total cost of a 6-month plan with 10% discount and 18% GST?"
+        },
+        "top_chunk": "Operating Hours and Discounts: IronPulse Fitness Studio operates from 5:30 AM to 10:30 PM on weekdays and 6:30 AM to 9:00 PM on weekends. Students with valid college ID are eligible for a 10% discount on all plans, subject to 18% GST."
+      },
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 6,
+          "discount_pct": 10.0,
+          "gst_pct": 18.0
+        },
+        "result": {
+          "plan_months": 6,
+          "base_fee_inr": 11500.0,
+          "discount_pct": 10.0,
+          "discount_inr": 1150.0,
+          "after_discount_inr": 10350.0,
+          "gst_pct": 18.0,
+          "gst_inr": 1863.0,
+          "total_fee_inr": 12213.0
+        }
+      }
+    ],
+    "final_answer": "Operating Hours and Discounts: IronPulse Fitness Studio operates from 5:30 AM to 10:30 PM on weekdays and 6:30 AM to 9:00 PM on weekends. Students with valid college ID are eligible for a 10% discount on all plans, subject to 18% GST. Total fee for 6-month plan (discount 10.0%, GST 18.0%) = Rs 12,213.00."
+  },
+  {
+    "question": "Are students eligible for a discount and what will I pay for a 1-month plan with student discount and 18% GST?",
+    "plan": [
+      "search_policy",
+      "fee_calculator"
+    ],
+    "tool_calls": [
+      {
+        "tool": "search_policy",
+        "args": {
+          "question": "Are students eligible for a discount and what will I pay for a 1-month plan with student discount and 18% GST?"
+        },
+        "top_chunk": "Operating Hours and Discounts: IronPulse Fitness Studio operates from 5:30 AM to 10:30 PM on weekdays and 6:30 AM to 9:00 PM on weekends. Students with valid college ID are eligible for a 10% discount on all plans, subject to 18% GST."
+      },
+      {
+        "tool": "fee_calculator",
+        "args": {
+          "plan_months": 1,
+          "discount_pct": 10.0,
+          "gst_pct": 18.0
+        },
+        "result": {
+          "plan_months": 1,
+          "base_fee_inr": 2500.0,
+          "discount_pct": 10.0,
+          "discount_inr": 250.0,
+          "after_discount_inr": 2250.0,
+          "gst_pct": 18.0,
+          "gst_inr": 405.0,
+          "total_fee_inr": 2655.0
+        }
+      }
+    ],
+    "final_answer": "Operating Hours and Discounts: IronPulse Fitness Studio operates from 5:30 AM to 10:30 PM on weekdays and 6:30 AM to 9:00 PM on weekends. Students with valid college ID are eligible for a 10% discount on all plans, subject to 18% GST. Total fee for 1-month plan (discount 10.0%, GST 18.0%) = Rs 2,655.00."
+  }
+]

@@ -1,0 +1,19 @@
+backend,message,chosen_tool,correct,seconds
+gemini,Check usage for subscriber SUB001,usage_of,1,0.00012
+gemini,Recommend a plan for 18 GB data and 700 minutes,recommend_plan,1,0.0001
+gemini,Show current data and calls usage of SUB012,usage_of,1,6e-05
+gemini,Which cheapest plan covers 42 GB and 1800 min calls?,recommend_plan,1,1e-05
+gemini,Get usage details for SUB025,usage_of,1,6e-05
+gemini,Best recharge plan for 8 GB data and 200 minutes?,recommend_plan,1,1e-05
+ollama,Check usage for subscriber SUB001,usage_of,1,0.01694
+ollama,Recommend a plan for 18 GB data and 700 minutes,recommend_plan,1,0.00053
+ollama,Show current data and calls usage of SUB012,usage_of,1,0.00046
+ollama,Which cheapest plan covers 42 GB and 1800 min calls?,recommend_plan,1,0.00037
+ollama,Get usage details for SUB025,usage_of,1,0.00045
+ollama,Best recharge plan for 8 GB data and 200 minutes?,recommend_plan,1,0.00036
+hf,Check usage for subscriber SUB001,usage_of,1,0.00012
+hf,Recommend a plan for 18 GB data and 700 minutes,recommend_plan,1,5e-05
+hf,Show current data and calls usage of SUB012,usage_of,1,8e-05
+hf,Which cheapest plan covers 42 GB and 1800 min calls?,recommend_plan,1,4e-05
+hf,Get usage details for SUB025,usage_of,1,9e-05
+hf,Best recharge plan for 8 GB data and 200 minutes?,recommend_plan,1,4e-05

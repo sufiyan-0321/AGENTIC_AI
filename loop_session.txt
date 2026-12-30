@@ -1,0 +1,31 @@
+=== Recharge Agent Loop (backend=gemini) ===
+
+[Perception] Check usage for subscriber SUB001
+[Decision]   {"tool": "usage_of", "args": {"subscriber_id": "SUB001"}}
+[Function]   usage_of({'subscriber_id': 'SUB001'}) -> {"found": true, "subscriber_id": "SUB001", "data_gb": 22.79, "calls_min": 910, "current_plan_inr": 479}
+[Output]     Matched expected=usage_of: True
+
+[Perception] Recommend a plan for 18 GB data and 700 minutes
+[Decision]   {"tool": "recommend_plan", "args": {"data_gb": 18.0, "calls_min": 700}}
+[Function]   recommend_plan({'data_gb': 18.0, 'calls_min': 700}) -> {"recommended_plan": "Value 299", "price_inr": 299, "data_allowance_gb": 25.0, "calls_allowance_min": 1000}
+[Output]     Matched expected=recommend_plan: True
+
+[Perception] Show current data and calls usage of SUB012
+[Decision]   {"tool": "usage_of", "args": {"subscriber_id": "SUB012"}}
+[Function]   usage_of({'subscriber_id': 'SUB012'}) -> {"found": true, "subscriber_id": "SUB012", "data_gb": 5.89, "calls_min": 3055, "current_plan_inr": 479}
+[Output]     Matched expected=usage_of: True
+
+[Perception] Which cheapest plan covers 42 GB and 1800 min calls?
+[Decision]   {"tool": "recommend_plan", "args": {"data_gb": 42.0, "calls_min": 1800}}
+[Function]   recommend_plan({'data_gb': 42.0, 'calls_min': 1800}) -> {"recommended_plan": "Power 479", "price_inr": 479, "data_allowance_gb": 45.0, "calls_allowance_min": 2500}
+[Output]     Matched expected=recommend_plan: True
+
+[Perception] Get usage details for SUB025
+[Decision]   {"tool": "usage_of", "args": {"subscriber_id": "SUB025"}}
+[Function]   usage_of({'subscriber_id': 'SUB025'}) -> {"found": true, "subscriber_id": "SUB025", "data_gb": 53.74, "calls_min": 2367, "current_plan_inr": 479}
+[Output]     Matched expected=usage_of: True
+
+[Perception] Best recharge plan for 8 GB data and 200 minutes?
+[Decision]   {"tool": "recommend_plan", "args": {"data_gb": 8.0, "calls_min": 200}}
+[Function]   recommend_plan({'data_gb': 8.0, 'calls_min': 200}) -> {"recommended_plan": "Starter 199", "price_inr": 199, "data_allowance_gb": 10.0, "calls_allowance_min": 300}
+[Output]     Matched expected=recommend_plan: True

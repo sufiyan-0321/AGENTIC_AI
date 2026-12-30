@@ -1,0 +1,41 @@
+msg_id,flat_no,category,urgency,action,reason,expected_action,matched
+MSG001,A-103,water_leak,medium,call_plumber,Plumbing issue (water_leak) with medium urgency.,call_plumber,1
+MSG002,B-201,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG003,D-101,power_cut,medium,call_electrician,Electrical/lift issue (power_cut) with medium urgency.,call_electrician,1
+MSG004,B-201,parking_dispute,medium,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG005,D-204,noise,low,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG006,A-204,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG007,C-202,water_leak,low,call_plumber,Plumbing issue (water_leak) with low urgency.,call_plumber,1
+MSG008,A-104,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG009,C-303,power_cut,medium,call_electrician,Electrical/lift issue (power_cut) with medium urgency.,call_electrician,1
+MSG010,D-501,parking_dispute,low,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG011,A-503,noise,low,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG012,B-101,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG013,C-102,water_leak,high,call_plumber,Plumbing issue (water_leak) with high urgency.,call_plumber,1
+MSG014,D-304,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG015,B-303,power_cut,high,call_electrician,Electrical/lift issue (power_cut) with high urgency.,call_electrician,1
+MSG016,C-102,parking_dispute,medium,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG017,B-404,noise,low,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG018,B-301,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG019,A-304,water_leak,low,call_plumber,Plumbing issue (water_leak) with low urgency.,call_plumber,1
+MSG020,A-203,lift_stuck,low,call_electrician,Electrical/lift issue (lift_stuck) with low urgency.,call_electrician,1
+MSG021,D-404,power_cut,high,call_electrician,Electrical/lift issue (power_cut) with high urgency.,call_electrician,1
+MSG022,C-202,parking_dispute,low,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG023,D-504,noise,low,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG024,B-204,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG025,A-102,water_leak,medium,call_plumber,Plumbing issue (water_leak) with medium urgency.,call_plumber,1
+MSG026,D-501,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG027,D-504,power_cut,high,call_electrician,Electrical/lift issue (power_cut) with high urgency.,call_electrician,1
+MSG028,A-103,parking_dispute,low,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG029,A-304,noise,high,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG030,D-103,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG031,A-302,water_leak,medium,call_plumber,Plumbing issue (water_leak) with medium urgency.,call_plumber,1
+MSG032,C-201,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG033,D-101,power_cut,high,call_electrician,Electrical/lift issue (power_cut) with high urgency.,call_electrician,1
+MSG034,C-201,parking_dispute,medium,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1
+MSG035,A-104,noise,medium,notify_secretary,Community rule issue (noise) requires secretary review.,notify_secretary,1
+MSG036,B-204,garbage,low,create_ticket,Housekeeping/general issue (garbage) logged as maintenance ticket.,create_ticket,1
+MSG037,C-504,water_leak,medium,call_plumber,Plumbing issue (water_leak) with medium urgency.,call_plumber,1
+MSG038,B-304,lift_stuck,high,call_electrician,Electrical/lift issue (lift_stuck) with high urgency.,call_electrician,1
+MSG039,D-504,power_cut,medium,call_electrician,Electrical/lift issue (power_cut) with medium urgency.,call_electrician,1
+MSG040,B-201,parking_dispute,low,notify_secretary,Community rule issue (parking_dispute) requires secretary review.,notify_secretary,1

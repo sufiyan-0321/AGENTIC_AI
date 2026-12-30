@@ -1,0 +1,402 @@
+[
+  {
+    "msg_id": "MSG001",
+    "flat_no": "A-103",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG002",
+    "flat_no": "B-201",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG003",
+    "flat_no": "D-101",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG004",
+    "flat_no": "B-201",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG005",
+    "flat_no": "D-204",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG006",
+    "flat_no": "A-204",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG007",
+    "flat_no": "C-202",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with low urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with low urgency.\"}"
+  },
+  {
+    "msg_id": "MSG008",
+    "flat_no": "A-104",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG009",
+    "flat_no": "C-303",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG010",
+    "flat_no": "D-501",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG011",
+    "flat_no": "A-503",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG012",
+    "flat_no": "B-101",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG013",
+    "flat_no": "C-102",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG014",
+    "flat_no": "D-304",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG015",
+    "flat_no": "B-303",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG016",
+    "flat_no": "C-102",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG017",
+    "flat_no": "B-404",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG018",
+    "flat_no": "B-301",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG019",
+    "flat_no": "A-304",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with low urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with low urgency.\"}"
+  },
+  {
+    "msg_id": "MSG020",
+    "flat_no": "A-203",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with low urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with low urgency.\"}"
+  },
+  {
+    "msg_id": "MSG021",
+    "flat_no": "D-404",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG022",
+    "flat_no": "C-202",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG023",
+    "flat_no": "D-504",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG024",
+    "flat_no": "B-204",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG025",
+    "flat_no": "A-102",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG026",
+    "flat_no": "D-501",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG027",
+    "flat_no": "D-504",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG028",
+    "flat_no": "A-103",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG029",
+    "flat_no": "A-304",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG030",
+    "flat_no": "D-103",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG031",
+    "flat_no": "A-302",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG032",
+    "flat_no": "C-201",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG033",
+    "flat_no": "D-101",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG034",
+    "flat_no": "C-201",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG035",
+    "flat_no": "A-104",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (noise) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (noise) requires secretary review.\"}"
+  },
+  {
+    "msg_id": "MSG036",
+    "flat_no": "B-204",
+    "expected_action": "create_ticket",
+    "chosen_action": "create_ticket",
+    "reason": "Housekeeping/general issue (garbage) logged as maintenance ticket.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"create_ticket\", \"reason\": \"Housekeeping/general issue (garbage) logged as maintenance ticket.\"}"
+  },
+  {
+    "msg_id": "MSG037",
+    "flat_no": "C-504",
+    "expected_action": "call_plumber",
+    "chosen_action": "call_plumber",
+    "reason": "Plumbing issue (water_leak) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_plumber\", \"reason\": \"Plumbing issue (water_leak) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG038",
+    "flat_no": "B-304",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (lift_stuck) with high urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (lift_stuck) with high urgency.\"}"
+  },
+  {
+    "msg_id": "MSG039",
+    "flat_no": "D-504",
+    "expected_action": "call_electrician",
+    "chosen_action": "call_electrician",
+    "reason": "Electrical/lift issue (power_cut) with medium urgency.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"call_electrician\", \"reason\": \"Electrical/lift issue (power_cut) with medium urgency.\"}"
+  },
+  {
+    "msg_id": "MSG040",
+    "flat_no": "B-201",
+    "expected_action": "notify_secretary",
+    "chosen_action": "notify_secretary",
+    "reason": "Community rule issue (parking_dispute) requires secretary review.",
+    "matched": 1,
+    "mode": "local_fallback_no_api_key",
+    "raw_reply": "{\"action\": \"notify_secretary\", \"reason\": \"Community rule issue (parking_dispute) requires secretary review.\"}"
+  }
+]

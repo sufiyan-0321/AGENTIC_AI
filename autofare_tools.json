@@ -1,0 +1,65 @@
+[
+  {
+    "name": "estimate_fare",
+    "description": "Calculate the total Ahmedabad auto-rickshaw fare in INR. Use this when the user gives trip distance in kilometres (km), optional waiting time in minutes, and/or whether the ride is at night (25% surcharge).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "distance_km": {
+          "type": "number",
+          "description": "Trip distance in kilometres (km)."
+        },
+        "waiting_minutes": {
+          "type": "number",
+          "description": "Traffic or stop waiting time in minutes."
+        },
+        "is_night": {
+          "type": "boolean",
+          "description": "True if the ride happens at night."
+        }
+      },
+      "required": [
+        "distance_km",
+        "waiting_minutes",
+        "is_night"
+      ]
+    }
+  },
+  {
+    "name": "split_fare",
+    "description": "Split a known total fare amount in INR equally across multiple riders. Use this when the user asks how much each person/friend/rider pays for a given total fare.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "number",
+          "description": "Total ride fare in INR."
+        },
+        "riders": {
+          "type": "integer",
+          "description": "Number of riders sharing the fare (must be >= 1)."
+        }
+      },
+      "required": [
+        "total",
+        "riders"
+      ]
+    }
+  },
+  {
+    "name": "tip_suggestion",
+    "description": "Suggest a fair driver tip in INR (5% of total fare, minimum Rs 5). Use this when the user asks how much tip or extra gratitude amount to give the auto driver.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "number",
+          "description": "Total ride fare in INR."
+        }
+      },
+      "required": [
+        "total"
+      ]
+    }
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "prompt": "My ride was 7.2 km with 6 minutes waiting at night, what do I pay?",
+    "expected_tool": "estimate_fare",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 7.2,
+      "waiting_minutes": 6.0,
+      "is_night": true
+    },
+    "tool_result": 152,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "Estimate auto fare for 4.5 km during the day with no waiting.",
+    "expected_tool": "estimate_fare",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 4.5,
+      "waiting_minutes": 0.0,
+      "is_night": false
+    },
+    "tool_result": 72,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "How much for a 10 km night ride with 12 minutes in traffic?",
+    "expected_tool": "estimate_fare",
+    "chosen_tool": "estimate_fare",
+    "arguments": {
+      "distance_km": 10.0,
+      "waiting_minutes": 12.0,
+      "is_night": true
+    },
+    "tool_result": 216,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "Our total fare is Rs 180 and 3 friends are sharing it. How much each?",
+    "expected_tool": "split_fare",
+    "chosen_tool": "split_fare",
+    "arguments": {
+      "total": 180.0,
+      "riders": 3
+    },
+    "tool_result": 60.0,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "Split a Rs 250 auto bill between 4 riders.",
+    "expected_tool": "split_fare",
+    "chosen_tool": "split_fare",
+    "arguments": {
+      "total": 250.0,
+      "riders": 4
+    },
+    "tool_result": 62.5,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "What is a good tip on a Rs 240 auto ride?",
+    "expected_tool": "tip_suggestion",
+    "chosen_tool": "tip_suggestion",
+    "arguments": {
+      "total": 240.0
+    },
+    "tool_result": 12,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "How much extra tip should I give the driver for a Rs 70 fare?",
+    "expected_tool": "tip_suggestion",
+    "chosen_tool": "tip_suggestion",
+    "arguments": {
+      "total": 70.0
+    },
+    "tool_result": 5,
+    "mode": "local_fallback_no_api_key"
+  },
+  {
+    "prompt": "We have a Rs 120 fare split across 2 passengers, per person cost?",
+    "expected_tool": "split_fare",
+    "chosen_tool": "split_fare",
+    "arguments": {
+      "total": 120.0,
+      "riders": 2
+    },
+    "tool_result": 60.0,
+    "mode": "local_fallback_no_api_key"
+  }
+]
